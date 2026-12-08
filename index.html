@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#11130f" />
+    <meta name="description" content="조선의 궁궐과 시간 측정 유물을 탐험하는 인터랙티브 3D 전시" />
+    <title>궁궐의 시간 — 근정전</title>
+    <script type="module" crossorigin src="./assets/index-BKiu9c_r.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CRjWIPe5.css">
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="scene" aria-label="근정전 3D 전시"></canvas>
+
+      <header class="masthead">
+        <a class="brand" href="#" aria-label="궁궐의 시간 처음으로">
+          <span class="brand__seal">時</span>
+          <span>
+            <strong>궁궐의 시간</strong>
+            <small>THE PALACE OF TIME</small>
+          </span>
+        </a>
+        <div class="masthead__right">
+          <div class="era" aria-label="현재 장면">경복궁 · 근정전</div>
+          <time id="now" class="now" aria-label="현재 한국 시각"></time>
+          <details class="sijin"><summary>12시진표</summary><div id="sijin-table"></div></details>
+        </div>
+      </header>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">INTERACTIVE EXHIBITION · 01</p>
+        <h1 id="hero-title"><span>빛이 머무는 곳,</span> 시간이 깨어난다.</h1>
+        <p class="hero__copy">왕이 되어 근정전 마당을 걸어 보세요.<br />해시계와 물시계, 측우기를 직접 움직여 볼 수 있습니다.<br />근정전 안에는 임금의 자리가 있습니다.</p>
+        <button id="enter-button" class="enter-button" type="button">
+          <span>공간 살펴보기</span>
+          <span aria-hidden="true">↘</span>
+        </button>
+      </section>
+
+      <aside class="controls" aria-label="3D 조작">
+        <button id="light-button" type="button" aria-pressed="false" title="현재 한국 시각 → 오늘 낮 → 오늘 밤"><span class="control-icon">◐</span><span>현재</span></button>
+        <button id="rotate-button" type="button" aria-pressed="false"><span class="control-icon">↻</span><span>회전</span></button>
+        <button id="reset-button" type="button"><span class="control-icon">⌂</span><span>초기화</span></button>
+      </aside>
+
+      <div class="loading" id="loading" role="status" aria-live="polite">
+        <div class="loading__line"><span id="loading-bar"></span></div>
+        <p><strong id="loading-percent">0%</strong> 근정전을 불러오는 중</p>
+      </div>
+
+      <div class="hint" id="hint">WASD 이동 · Shift 달리기 · 드래그 카메라 · 스크롤 확대 · 안내판 앞에서 E</div>
+      <div class="interaction" id="interaction" aria-live="polite"></div>
+
+      <footer class="credits">
+        <span>3D 자료 제공: 국가유산청 · 공공누리 제1유형 · <a href="credits.html" target="_blank">출처 전체 보기</a></span>
+        <a href="https://digital.khs.go.kr/" target="_blank" rel="noreferrer">국가유산 디지털 서비스 ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>
